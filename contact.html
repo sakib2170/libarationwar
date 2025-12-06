@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+     <link rel="stylesheet" href=".//css/bootstrap.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+   <div class="header">
+        <nav class="navbar navbar-expand-lg bg-dark">
+            <div class="container">
+                <a class="navbar-brand text-light fs-4 fw-bold latter-space">BANGLADESH</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active text-light" aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="document.html">Document</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="interview.html">Interview</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="gallery.html">Gallery</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </div>
+
+      <section class="about">
+    <div class="image">
+      <img src="./img/banner.jpg" alt="">
+    </div>
+    <div class="caption">
+      <h2>contact Section</h2>
+    </div>
+  </section>
+
+
+
+    <section class="contact my-3" id="contactForm">
+        <div class="container">
+            <h2 class="text-center my-4 fs-2">Contact</h2>
+            <div class="card rounded-3">
+                <div class="card-body">
+
+                                        <form>
+                        <div class="mb-3">
+                            <label for="Name" class="form-label">First Name:</label>
+                            <input type="text" class="form-control" id="name" aria-describedby="emailHelp">
+                        </div>
+                        <div class="mb-3">
+                            <label for="Email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email">
+                        </div>
+                        <div class="mb-3">
+                            <label for="phone" class="form-label">Phone:</label>
+                            <input type="text" class="form-control" id="phone" aria-describedby="emailHelp" >
+                        </div>
+                        <div class="mb-3">
+                            <label for="web" class="form-label">Website:</label>
+                            <input type="text" class="form-control" id="web" aria-describedby="emailHelp" >
+                        </div>
+                        <div class="mb-3">
+                            <label for="File" class="form-label">File Upload</label>
+                            <input type="file" class="form-control" id="File">
+                        </div>
+                        <div class="mb-3 text-center">
+                            <button type="submit" class="btn btn-primary ">Submit</button>
+                        </div>
+                
+                </form>
+                  </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="direct-contact pb-4">
+        <div class="container">
+            <h2 class="text-center text-success pt-4 pb-4">Direct Contact</h2>
+            <div class="card">
+                <h2 class="text-center pt-4 pb-4">Contact Details</h2>
+                <div class="card-body">
+                    <strong>Name:</strong>
+                    <p>MD OLI ULLAH</p>
+                    <strong>Phone:</strong>
+                    <p><a href="tel:">+8801725874123</a></p>
+                    <strong>Email:</strong>
+                    <p><a href="mailto:mdabusayedbinamin@gmail.com">mdabusayedbinamin@gmail.com</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="fotter">
+    <footer>
+      <div class="container-fluid bg-dark text-center text-light p-3">
+        <p class="mb-0 text-white">@MD SAKIB HASSAN & All rights reserved.</p>
+         <div id="timedate"></div>
+      </div>
+           
+    </footer>
+   </section>
+
+
+  <script src="./js/bootstrap.bundle.min.js"></script>
+  <script src="./index.js"></script>
+          <script>
+      function updateClock(){
+                const now = new Date();
+               const Options={
+                    weekday:'long',
+                    year:'numeric',
+                    month:'long',
+                    day:'numeric',
+                    hour:'2-digit',
+                    minute:'2-digit',
+                    second:'2-digit'
+
+                };
+                document.getElementById('timedate').innerHTML = 
+                now.toLocaleDateString('en-US', Options);
+
+            }
+            updateClock();
+            setInterval(updateClock , 1000);
+    </script>
+
+</body>
